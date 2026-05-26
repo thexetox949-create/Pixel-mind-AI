@@ -1,0 +1,6 @@
+{
+  "name": "PixelMind AI",
+  "description": "Premium AI-powered photo editing app with image enhancer, background remover, avatar generator, old photo restoration, and HD upscaling styles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

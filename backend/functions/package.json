@@ -1,0 +1,16 @@
+{
+  "name": "pixelmind-firebase-functions",
+  "description": "Firebase Cloud Functions to proxy secure API calls without embedding keys into compilation APKs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.1.0",
+    "firebase-functions": "^5.0.1",
+    "axios": "^1.6.8",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": "18"
+  },
+  "private": true
+}
